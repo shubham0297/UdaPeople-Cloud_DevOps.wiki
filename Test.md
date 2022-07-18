@@ -4,7 +4,6 @@
 OS Version: 22.04
 machine type: n2-standard-2
  | Configuration: adduser, apparmor, apport, apport-symptoms, apt, apt-transport-https, apt-utils, aptitude, aptitude-common, base-files
-
 Workload: Multiple transactions carried out from this VM for all the rewards that need to be generated for the validators in the network
  | Pranay Valson      | Pranay Valson | Pranay Valson | Manual: If you make a new release for any of these nodes, we have to pull in the recent changes from the Git repository, create a binary and then deploying the binary by replacing the symlink inside the VM. Next step will be to restart the service which is run by systemd.
 
