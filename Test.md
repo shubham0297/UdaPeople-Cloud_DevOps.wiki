@@ -1,5 +1,5 @@
-| Tables        | Are           | Cool  |  Tables        | Are           | Cool  |Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|  ------------- |:-------------:| -----:| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |  col 3 is      | right-aligned | $1600 | col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |  col 2 is      | centered      |   $12 | col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |  zebra stripes | are neat      |    $1 | zebra stripes | are neat      |    $1 |
+| Virtual Machines/Clusters/Node        | Purpose of the VM's/ Cluster          | Purpose of the VM's/ Cluster  |  Workloads/Applications/other Configs running on VM''s/Clusters| Owner/Status           | Security Standard/Level (like current patch level, latest recommended updates?)|Security Standard/Level (like current patch level, latest recommended updates?)| Automated/Manual and Future state|
+| ------------- |:-------------:| -----:|  ------------- |:-------------:| -----:| ------------- |:-------------:| 
+| col 3 is      | right-aligned | $1600 |  col 3 is      | right-aligned | $1600 | col 3 is      | right-aligned | 
+| col 2 is      | centered      |   $12 |  col 2 is      | centered      |   $12 | col 2 is      | centered      | 
+| zebra stripes | are neat      |    $1 |  zebra stripes | are neat      |    $1 | zebra stripes | are neat      | 
